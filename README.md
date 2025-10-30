@@ -1,4 +1,4 @@
-# 💻 Hi, I'm Rhea Mishra  
+# 😸 Hi, I'm Rhea Mishra  
 **Ex-Capital Markets Operations Associate | Aspiring Data Analyst | Finance + Data Enthusiast**
 
 ---

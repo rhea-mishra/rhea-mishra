@@ -30,7 +30,7 @@ Currently, I'm transitioning into **data analytics**, combining my finance found
 ![DTCC](https://img.shields.io/badge/DTCC-000000?style=for-the-badge&logoColor=white)
 
 **Also familiar with:**  
-`Astrid` · `Match Monitor` · `Global1` · `Financial Data Analysis` · `Reconciliation` · `Regulatory Reporting`  
+`Astrid` · `Match Monitor` · `Global1` · `Financial Data Analysis` · `Regulatory Reporting`  
 
 ---
 

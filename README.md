@@ -4,7 +4,7 @@
 ---
 
 ### 👋 About Me  
-I'm a finance professional with **3+ years of experience** n **reference data at Franklin Templeton** and **capotal market post-trade operation** at **Accenture**.
+I'm a finance professional with **3+ years of experience** n **reference data at Franklin Templeton** and **capital market post-trade operation** at **Accenture**.
 Currently, I'm transitioning into **data analytics**, combining my finance foundation with technical upskilling in **Python, SQL, Power BI, and VBA** to turn data into actionable insights.
 
 ---

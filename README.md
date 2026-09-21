@@ -1,11 +1,10 @@
 # 😸 Hi, I'm Rhea Mishra  
-**Ex-Capital Markets Operations Associate | Aspiring Data Analyst | Finance + Data Enthusiast**
+**Investment Banking Ops Analyst | Aspiring Data Analyst | Finance + Data Enthusiast**
 
 ---
 
 ### 👋 About Me  
-I'm a finance professional with **2 years of experience** in **post-trade operations and capital markets** at **Accenture**, where I managed trade settlements, reconciliations, and compliance reporting across global markets.  
-
+I'm a finance professional with **3+ years of experience** n **reference data at Franklin Templeton** and **capotal market post-trade operation** at **Accenture**.
 Currently, I'm transitioning into **data analytics**, combining my finance foundation with technical upskilling in **Python, SQL, Power BI, and VBA** to turn data into actionable insights.
 
 ---
